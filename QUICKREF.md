@@ -3,7 +3,7 @@
 ## 🔐 Login
 
 ```bash
-ssh your_username@172.18.0.83
+ssh your_username@172.16.72.5
 passwd  # Change password on first login
 ```
 
@@ -98,8 +98,8 @@ exit
 
 ```bash
 # On your LOCAL machine:
-scp user@172.18.0.83:~/my_project/models/mnist_nn.pth ./
-scp user@172.18.0.83:~/my_project/results/* ./results/
+scp user@172.16.72.5:~/my_project/models/mnist_nn.pth ./
+scp user@172.16.72.5:~/my_project/results/* ./results/
 ```
 
 ## 🐛 Common Fixes

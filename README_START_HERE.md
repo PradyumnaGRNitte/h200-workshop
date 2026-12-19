@@ -92,7 +92,7 @@ data/
 
 ```bash
 # From your laptop/workstation:
-scp -r data/ your_username@172.18.0.83:~/my_project/
+scp -r data/ your_username@172.16.72.5:~/my_project/
 ```
 
 ### Step 3: Decide Which Script to Use
@@ -101,7 +101,7 @@ scp -r data/ your_username@172.18.0.83:~/my_project/
 
 ```bash
 # SSH to H200
-ssh your_username@172.18.0.83
+ssh your_username@172.16.72.5
 
 # Activate environment
 cd ~/my_project
@@ -287,7 +287,7 @@ ls -l data/train/
 ls -l data/test/
 
 # If missing, upload again:
-# From your laptop: scp -r data/ user@172.18.0.83:~/my_project/
+# From your laptop: scp -r data/ user@172.16.72.5:~/my_project/
 ```
 
 ---

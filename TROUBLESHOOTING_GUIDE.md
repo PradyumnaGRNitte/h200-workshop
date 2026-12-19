@@ -43,7 +43,7 @@ ls -l data/test/
 **FIX:**
 ```bash
 # If missing, upload from your laptop:
-scp -r ./my_data/ user@172.18.0.83:~/my_project/data/
+scp -r ./my_data/ user@172.16.72.5:~/my_project/data/
 
 # Make sure you're in the right directory
 cd ~/my_project
@@ -133,7 +133,7 @@ done
 rm corrupted_image.jpg
 
 # Option 2: Re-download/re-upload corrupted files
-scp ./fixed_image.jpg user@172.18.0.83:~/my_project/data/train/class1/
+scp ./fixed_image.jpg user@172.16.72.5:~/my_project/data/train/class1/
 ```
 
 ---

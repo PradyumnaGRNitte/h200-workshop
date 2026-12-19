@@ -6,7 +6,7 @@
 
 ```bash
 # 1. SSH to H200 server
-ssh your_username@172.18.0.83
+ssh your_username@172.16.72.5
 
 # 2. Clone repository
 git clone https://github.com/YOUR_USERNAME/h200-workshop.git
